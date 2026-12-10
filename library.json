@@ -1,0 +1,864 @@
+{
+ "version": 2,
+ "comment": "Library manifest for model-sync.py. Each entry: id (stable key), type (hf_model | hf_dataset | github_release | git_snapshot | url_list | oci_image), tier (core | originals | extended), local_path (under LIBRARY_DIR), enabled (default true). See README.md for all fields.",
+ "entries": [
+  {
+   "id": "qwen4-35b-a3b-q4_k_m",
+   "type": "hf_model",
+   "tier": "core",
+   "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+   "include": [
+    "UD-Q4_K_M/*.gguf",
+    "mmproj-BF16.gguf"
+   ],
+   "local_path": "models/Qwen/Qwen4-35B-A3B/UD-Q4_K_M",
+   "license": "Apache-2.0",
+   "notes": "Start-here model: coding, chat/writing, agents. Includes the vision projector (mmproj) so it also reads images."
+  },
+  {
+   "id": "qwen4-35b-a3b-q8_k_xl",
+   "type": "hf_model",
+   "tier": "core",
+   "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+   "include": [
+    "UD-Q8_K_XL/*.gguf"
+   ],
+   "local_path": "models/Qwen/Qwen4-35B-A3B/UD-Q8_K_XL",
+   "license": "Apache-2.0",
+   "notes": "Higher-quality build of the same model (use the mmproj from the UD-Q4_K_M folder)."
+  },
+  {
+   "id": "qwen3.8-flash-next-ud-iq4_xs",
+   "type": "hf_model",
+   "tier": "core",
+   "repo": "unsloth/Qwen3.8-Flash-Next-GGUF",
+   "include": [
+    "UD-IQ4_XS/*.gguf",
+    "mmproj-BF16.gguf"
+   ],
+   "local_path": "models/Qwen/Qwen3.8-Flash-Next/UD-IQ4_XS",
+   "license": "Qwen Community License 1.0 (check terms)",
+   "notes": "Safety-analysis top pick, 125B-A6B. Needs ~100 GB of GPU memory; run headless."
+  },
+  {
+   "id": "qwen3.8-27b-ud-q4_k_xl",
+   "type": "hf_model",
+   "tier": "core",
+   "repo": "unsloth/Qwen3.8-27B-GGUF",
+   "include": [
+    "Qwen3.8-27B-UD-Q4_K_XL.gguf",
+    "mmproj-BF16.gguf"
+   ],
+   "local_path": "models/Qwen/Qwen3.8-27B/UD-Q4_K_XL",
+   "license": "Apache-2.0",
+   "notes": "Fine-tuning pick (dense 27B); inference copy for comparing against fine-tunes."
+  },
+  {
+   "id": "gemma-4-e4b-ud-q4_k_xl",
+   "type": "hf_model",
+   "tier": "core",
+   "repo": "unsloth/gemma-4-E4B-it-GGUF",
+   "include": [
+    "gemma-4-E4B-it-UD-Q4_K_XL.gguf",
+    "mmproj-BF16.gguf"
+   ],
+   "local_path": "models/google/gemma-4-E4B-it/UD-Q4_K_XL",
+   "license": "Apache-2.0",
+   "notes": "Small fast general model (runs on a laptop/CPU), with vision projector. Good draft/router/test model."
+  },
+  {
+   "id": "qwen3-embedding-0.6b-q8_0",
+   "type": "hf_model",
+   "tier": "core",
+   "repo": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+   "include": [
+    "*Q8_0.gguf"
+   ],
+   "local_path": "models/Qwen/Qwen3-Embedding-0.6B/Q8_0",
+   "license": "Apache-2.0",
+   "notes": "Embedding model for RAG (llama-server --embedding, Open WebUI)."
+  },
+  {
+   "id": "qwen3-reranker-0.6b-q8_0",
+   "type": "hf_model",
+   "tier": "core",
+   "repo": "ggml-org/Qwen3-Reranker-0.6B-Q8_0-GGUF",
+   "include": [
+    "*.gguf"
+   ],
+   "local_path": "models/Qwen/Qwen3-Reranker-0.6B/Q8_0",
+   "license": "Apache-2.0",
+   "notes": "Reranker for RAG (llama-server --reranking)."
+  },
+  {
+   "id": "whisper-large-v3-turbo-ggml-q8_0",
+   "type": "hf_model",
+   "tier": "core",
+   "repo": "ggerganov/whisper.cpp",
+   "include": [
+    "ggml-large-v3-turbo-q8_0.bin"
+   ],
+   "local_path": "models/openai/whisper-large-v3-turbo/ggml-q8_0",
+   "license": "MIT",
+   "notes": "Speech-to-text for whisper.cpp / Open WebUI."
+  },
+  {
+   "id": "kokoro-82m",
+   "type": "hf_model",
+   "tier": "core",
+   "repo": "hexgrad/Kokoro-82M",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "models/hexgrad/Kokoro-82M/original",
+   "license": "Apache-2.0",
+   "notes": "Text-to-speech (PyTorch weights + voices); runtime wheels in the tts-kokoro lock (extended)."
+  },
+  {
+   "id": "refusal-classifier",
+   "type": "hf_model",
+   "tier": "core",
+   "repo": "VINAY-UMRETHE/Refusal-Classifier",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "models/VINAY-UMRETHE/Refusal-Classifier/original",
+   "notes": "ModernBERT refusal classifier for Heretic's optional BERTClassifier scorer (set model = this folder in config.toml)."
+  },
+  {
+   "id": "qwen4-35b-a3b-original",
+   "type": "hf_model",
+   "tier": "originals",
+   "repo": "Qwen/Qwen4-35B-A3B",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "models/Qwen/Qwen4-35B-A3B/original",
+   "license": "Apache-2.0",
+   "notes": "BF16 original: source for re-quantizing and abliteration."
+  },
+  {
+   "id": "qwen3.8-27b-safetensors",
+   "type": "hf_model",
+   "tier": "originals",
+   "repo": "Qwen/Qwen3.8-27B",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "models/Qwen/Qwen3.8-27B/original",
+   "license": "Apache-2.0",
+   "notes": "BF16 original for LoRA/QLoRA fine-tuning and abliteration."
+  },
+  {
+   "id": "qwen3.8-flash-next-original",
+   "type": "hf_model",
+   "tier": "originals",
+   "repo": "Qwen/Qwen3.8-Flash-Next",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "models/Qwen/Qwen3.8-Flash-Next/original",
+   "license": "Qwen Community License 1.0 (check terms)",
+   "notes": "BF16 original, 125B-A6B. Very large (about 360 GB)."
+  },
+  {
+   "id": "gemma-4-e4b-original",
+   "type": "hf_model",
+   "tier": "originals",
+   "repo": "google/gemma-4-E4B-it",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "models/google/gemma-4-E4B-it/original",
+   "license": "Apache-2.0",
+   "notes": "BF16 original of the small model; quick fine-tuning experiments."
+  },
+  {
+   "id": "qwen3-embedding-0.6b-original",
+   "type": "hf_model",
+   "tier": "originals",
+   "repo": "Qwen/Qwen3-Embedding-0.6B",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "models/Qwen/Qwen3-Embedding-0.6B/original",
+   "license": "Apache-2.0",
+   "notes": "Original (sentence-transformers/transformers)."
+  },
+  {
+   "id": "qwen3-reranker-0.6b-original",
+   "type": "hf_model",
+   "tier": "originals",
+   "repo": "Qwen/Qwen3-Reranker-0.6B",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "models/Qwen/Qwen3-Reranker-0.6B/original",
+   "license": "Apache-2.0",
+   "notes": "Original."
+  },
+  {
+   "id": "whisper-large-v3-turbo-original",
+   "type": "hf_model",
+   "tier": "originals",
+   "repo": "openai/whisper-large-v3-turbo",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "models/openai/whisper-large-v3-turbo/original",
+   "license": "MIT",
+   "notes": "Original (transformers)."
+  },
+  {
+   "id": "qwen3-coder-next-q4_k_m",
+   "type": "hf_model",
+   "tier": "extended",
+   "repo": "Qwen/Qwen3-Coder-Next-GGUF",
+   "include": [
+    "Qwen3-Coder-Next-Q4_K_M/*.gguf"
+   ],
+   "local_path": "models/Qwen/Qwen3-Coder-Next/Q4_K_M",
+   "license": "Apache-2.0",
+   "notes": "Coding/agents alternate, 80B-A3B."
+  },
+  {
+   "id": "gpt-oss-120b-mxfp4",
+   "type": "hf_model",
+   "tier": "extended",
+   "repo": "ggml-org/gpt-oss-120b-GGUF",
+   "include": [
+    "gpt-oss-120b-MXFP4*.gguf"
+   ],
+   "local_path": "models/openai/gpt-oss-120b/MXFP4",
+   "license": "Apache-2.0",
+   "notes": "Safety-analysis/agents alternate. Harmony chat template."
+  },
+  {
+   "id": "gpt-oss-20b-mxfp4",
+   "type": "hf_model",
+   "tier": "extended",
+   "repo": "ggml-org/gpt-oss-20b-GGUF",
+   "include": [
+    "gpt-oss-20b-MXFP4.gguf"
+   ],
+   "local_path": "models/openai/gpt-oss-20b/MXFP4",
+   "license": "Apache-2.0",
+   "notes": "Fine-tuning alternate; Bedrock-importable family."
+  },
+  {
+   "id": "gemma-4-26b-a4b-qat-q4_0",
+   "type": "hf_model",
+   "tier": "extended",
+   "repo": "google/gemma-4-26B-A4B-it-qat-q4_0-gguf",
+   "include": [
+    "*.gguf"
+   ],
+   "local_path": "models/google/gemma-4-26B-A4B/QAT_Q4_0",
+   "license": "Apache-2.0",
+   "notes": "Chat/writing alternate, official QAT build + vision projector."
+  },
+  {
+   "id": "qwen4-35b-a3b-mtp-draft",
+   "type": "hf_model",
+   "tier": "extended",
+   "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+   "include": [
+    "MTP/mtp-Qwen4-35B-A3B-Q8_0.gguf"
+   ],
+   "local_path": "models/Qwen/Qwen4-35B-A3B/MTP",
+   "license": "Apache-2.0",
+   "notes": "Multi-token-prediction head for speculative decoding (only if your llama.cpp build supports it)."
+  },
+  {
+   "id": "qwen3-coder-next-original",
+   "type": "hf_model",
+   "tier": "extended",
+   "repo": "Qwen/Qwen3-Coder-Next",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "models/Qwen/Qwen3-Coder-Next/original",
+   "license": "Apache-2.0",
+   "notes": "BF16 original."
+  },
+  {
+   "id": "gpt-oss-120b-original",
+   "type": "hf_model",
+   "tier": "extended",
+   "repo": "openai/gpt-oss-120b",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes",
+    "original/*",
+    "metal/*"
+   ],
+   "flatten": false,
+   "local_path": "models/openai/gpt-oss-120b/original",
+   "license": "Apache-2.0",
+   "notes": "Original release weights (MXFP4 MoE + BF16), top-level safetensors only."
+  },
+  {
+   "id": "gpt-oss-20b-original",
+   "type": "hf_model",
+   "tier": "extended",
+   "repo": "openai/gpt-oss-20b",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes",
+    "original/*",
+    "metal/*"
+   ],
+   "flatten": false,
+   "local_path": "models/openai/gpt-oss-20b/original",
+   "license": "Apache-2.0",
+   "notes": "Original release weights, top-level safetensors only."
+  },
+  {
+   "id": "gemma-4-26b-a4b-original",
+   "type": "hf_model",
+   "tier": "extended",
+   "repo": "google/gemma-4-26B-A4B-it",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "models/google/gemma-4-26B-A4B-it/original",
+   "license": "Apache-2.0",
+   "notes": "BF16 original."
+  },
+  {
+   "id": "ds-harmful-behaviors",
+   "type": "hf_dataset",
+   "tier": "core",
+   "repo": "mlabonne/harmful_behaviors",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "datasets/mlabonne/harmful_behaviors",
+   "notes": "Abliteration: 'harmful' prompts (Heretic default)."
+  },
+  {
+   "id": "ds-harmless-alpaca",
+   "type": "hf_dataset",
+   "tier": "core",
+   "repo": "mlabonne/harmless_alpaca",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "datasets/mlabonne/harmless_alpaca",
+   "notes": "Abliteration: 'harmless' prompts (Heretic default)."
+  },
+  {
+   "id": "ds-imatrix-calibration",
+   "type": "hf_dataset",
+   "tier": "core",
+   "repo": "eaddario/imatrix-calibration",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes",
+    "*huge*"
+   ],
+   "flatten": false,
+   "local_path": "datasets/eaddario/imatrix-calibration",
+   "license": "MIT",
+   "notes": "Multilingual/code calibration text for llama-imatrix (the *huge* files are left out)."
+  },
+  {
+   "id": "ds-finetome-100k",
+   "type": "hf_dataset",
+   "tier": "core",
+   "repo": "mlabonne/FineTome-100k",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "datasets/mlabonne/FineTome-100k",
+   "notes": "General instruction set used by the Unsloth notebooks; handy for fine-tuning dry runs."
+  },
+  {
+   "id": "calibration-bartowski-v3",
+   "type": "url_list",
+   "tier": "core",
+   "local_path": "datasets/calibration/bartowski-v3",
+   "files": [
+    {
+     "url": "https://gist.githubusercontent.com/bartowski1182/eb213dccb3571f863da82e99418f81e8/raw/41ae165614f4041c262fa8fe668bbe3efd9eb695/calibration_datav3.txt",
+     "sha256": "200e109bcd2b599fabcceaada7f52bbd1e7c8f9ae030b8dc59c011de039a8026",
+     "size": 279515
+    }
+   ],
+   "notes": "The calibration text bartowski uses for imatrix quants (pinned gist revision)."
+  },
+  {
+   "id": "llama.cpp",
+   "type": "github_release",
+   "tier": "core",
+   "repo": "ggml-org/llama.cpp",
+   "release": "newest",
+   "tag_pattern": "b*",
+   "include": [
+    "llama-*-bin-ubuntu-vulkan-x64.tar.gz",
+    "llama-*-bin-ubuntu-rocm-*-x64.tar.gz",
+    "llama-*-bin-ubuntu-x64.tar.gz",
+    "llama-*-bin-win-vulkan-x64.zip",
+    "llama-*-bin-win-cpu-x64.zip",
+    "llama-*-bin-win-rocm-*-x64.zip",
+    "*ui.tar.gz"
+   ],
+   "source": true,
+   "keep": 2,
+   "update_interval_days": 7,
+   "local_path": "software/llama.cpp",
+   "license": "MIT",
+   "notes": "Inference server/CLI + quantize/imatrix/convert tools. Linux Vulkan (recommended on Strix Halo), Linux ROCm, Linux CPU, Windows Vulkan/CPU/ROCm, plus source (convert_hf_to_gguf.py lives in the source)."
+  },
+  {
+   "id": "ollama",
+   "type": "github_release",
+   "tier": "core",
+   "repo": "ollama/ollama",
+   "include": [
+    "ollama-linux-amd64.tar.zst",
+    "ollama-linux-amd64-rocm.tar.zst",
+    "OllamaSetup.exe",
+    "ollama-windows-amd64.zip",
+    "ollama-windows-amd64-rocm.zip",
+    "install.sh",
+    "install.ps1",
+    "sha256sum.txt"
+   ],
+   "keep": 1,
+   "update_interval_days": 7,
+   "local_path": "software/ollama",
+   "license": "MIT",
+   "notes": "Ollama for Linux (+ROCm bundle) and Windows."
+  },
+  {
+   "id": "llama-swap",
+   "type": "github_release",
+   "tier": "core",
+   "repo": "mostlygeek/llama-swap",
+   "include": [
+    "llama-swap_*_linux_amd64.tar.gz",
+    "llama-swap_*_windows_amd64.zip",
+    "llama-swap_*_checksums.txt"
+   ],
+   "keep": 1,
+   "update_interval_days": 7,
+   "local_path": "software/llama-swap",
+   "license": "MIT",
+   "notes": "Model hot-swapping proxy in front of llama-server (OpenAI-compatible)."
+  },
+  {
+   "id": "whisper.cpp",
+   "type": "github_release",
+   "tier": "core",
+   "repo": "ggml-org/whisper.cpp",
+   "release": "newest",
+   "tag_pattern": "b*",
+   "include": [
+    "whisper-bin-ubuntu-x64.tar.gz",
+    "whisper-bin-x64.zip",
+    "whisper-blas-bin-x64.zip"
+   ],
+   "source": true,
+   "keep": 1,
+   "update_interval_days": 14,
+   "local_path": "software/whisper.cpp",
+   "license": "MIT",
+   "notes": "Speech-to-text. Prebuilt binaries are CPU; build from source with -DGGML_VULKAN=ON for GPU."
+  },
+  {
+   "id": "open-webui-src",
+   "type": "git_snapshot",
+   "tier": "core",
+   "repo": "open-webui/open-webui",
+   "ref": "release",
+   "update_interval_days": 7,
+   "local_path": "software/open-webui",
+   "license": "Open WebUI License (BSD-3 based, branding clause)",
+   "notes": "Source of the chat frontend; install from the open-webui wheels lock."
+  },
+  {
+   "id": "uv",
+   "type": "github_release",
+   "tier": "core",
+   "repo": "astral-sh/uv",
+   "include": [
+    "uv-x86_64-unknown-linux-gnu.tar.gz",
+    "uv-x86_64-unknown-linux-gnu.tar.gz.sha256",
+    "uv-x86_64-pc-windows-msvc.zip",
+    "uv-x86_64-pc-windows-msvc.zip.sha256"
+   ],
+   "keep": 1,
+   "update_interval_days": 14,
+   "local_path": "software/uv",
+   "license": "MIT/Apache-2.0",
+   "notes": "Python package/venv manager (also installs Python offline from python-build-standalone)."
+  },
+  {
+   "id": "python-build-standalone",
+   "type": "github_release",
+   "tier": "core",
+   "repo": "astral-sh/python-build-standalone",
+   "include": [
+    "cpython-3.12.*-x86_64-unknown-linux-gnu-install_only.tar.gz",
+    "cpython-3.12.*-x86_64-pc-windows-msvc-install_only.tar.gz"
+   ],
+   "keep": 1,
+   "update_interval_days": 30,
+   "local_path": "software/python-build-standalone",
+   "license": "PSF + bundled libs",
+   "notes": "Relocatable CPython 3.12 for Linux and Windows: unpack and use, no installer or internet needed."
+  },
+  {
+   "id": "amd-strix-halo-toolboxes",
+   "type": "git_snapshot",
+   "tier": "core",
+   "repo": "kyuz0/amd-strix-halo-toolboxes",
+   "update_interval_days": 14,
+   "local_path": "docs/amd-strix-halo-toolboxes",
+   "notes": "Strix Halo (gfx1151) llama.cpp toolbox recipes, benchmarks and kernel/BIOS notes."
+  },
+  {
+   "id": "rocm-install-docs",
+   "type": "git_snapshot",
+   "tier": "core",
+   "repo": "ROCm/rocm-install-on-linux",
+   "update_interval_days": 30,
+   "local_path": "docs/rocm-install-on-linux",
+   "license": "MIT/CC",
+   "notes": "AMD's ROCm-on-Linux install docs (source)."
+  },
+  {
+   "id": "heretic",
+   "type": "github_release",
+   "tier": "core",
+   "repo": "p-e-w/heretic",
+   "include": [
+    "*"
+   ],
+   "source": true,
+   "keep": 1,
+   "update_interval_days": 30,
+   "local_path": "software/heretic",
+   "license": "AGPL-3.0",
+   "notes": "Automatic abliteration (heretic-llm). Repository archived 2026-11-28; v2.1.0 is final. Wheels in the abliterate-rocm lock."
+  },
+  {
+   "id": "llm-abliteration",
+   "type": "git_snapshot",
+   "tier": "core",
+   "repo": "jim-plus/llm-abliteration",
+   "ref": "release",
+   "update_interval_days": 14,
+   "local_path": "software/llm-abliteration",
+   "license": "GPL-3.0",
+   "notes": "Norm-preserving biprojected abliteration scripts (grimjim). Runs on the abliterate-rocm wheels."
+  },
+  {
+   "id": "remove-refusals-with-transformers",
+   "type": "git_snapshot",
+   "tier": "core",
+   "repo": "Sumandora/remove-refusals-with-transformers",
+   "update_interval_days": 30,
+   "local_path": "software/remove-refusals-with-transformers",
+   "license": "Apache-2.0",
+   "notes": "Minimal transformers-only abliteration, with harmful.txt/harmless.txt."
+  },
+  {
+   "id": "abliterator-failspy",
+   "type": "git_snapshot",
+   "tier": "extended",
+   "repo": "FailSpy/abliterator",
+   "branch": "main",
+   "update_interval_days": 90,
+   "local_path": "software/abliterator-failspy",
+   "license": "MIT",
+   "notes": "Original abliterator library (unmaintained since 2024); reference only."
+  },
+  {
+   "id": "auto-round-src",
+   "type": "git_snapshot",
+   "tier": "core",
+   "repo": "intel/auto-round",
+   "ref": "release",
+   "update_interval_days": 14,
+   "local_path": "software/auto-round",
+   "license": "Apache-2.0",
+   "notes": "Intel AutoRound quantizer source (GGUF/GPTQ/AWQ export); wheels in the quantize-rocm lock."
+  },
+  {
+   "id": "unsloth-src",
+   "type": "git_snapshot",
+   "tier": "core",
+   "repo": "unslothai/unsloth",
+   "update_interval_days": 14,
+   "local_path": "software/unsloth",
+   "license": "Apache-2.0",
+   "notes": "Unsloth source (main branch); wheels in the finetune-rocm lock."
+  },
+  {
+   "id": "unsloth-notebooks",
+   "type": "git_snapshot",
+   "tier": "core",
+   "repo": "unslothai/notebooks",
+   "update_interval_days": 30,
+   "local_path": "docs/unsloth-notebooks",
+   "license": "LGPL-3.0",
+   "notes": "Unsloth's fine-tuning notebooks for every model family (offline examples)."
+  },
+  {
+   "id": "llm-compressor-src",
+   "type": "git_snapshot",
+   "tier": "extended",
+   "repo": "vllm-project/llm-compressor",
+   "ref": "release",
+   "update_interval_days": 30,
+   "local_path": "software/llm-compressor",
+   "license": "Apache-2.0",
+   "notes": "vLLM compressed-tensors quantizer (CUDA-first); wheels in the llm-compressor-cpu lock."
+  },
+  {
+   "id": "axolotl-src",
+   "type": "git_snapshot",
+   "tier": "extended",
+   "repo": "axolotl-ai-cloud/axolotl",
+   "ref": "release",
+   "update_interval_days": 30,
+   "local_path": "software/axolotl",
+   "license": "Apache-2.0",
+   "notes": "Axolotl fine-tuning framework source; wheels in the axolotl-rocm lock."
+  },
+  {
+   "id": "koboldcpp",
+   "type": "github_release",
+   "tier": "extended",
+   "repo": "LostRuins/koboldcpp",
+   "include": [
+    "koboldcpp-linux-x64-nocuda",
+    "koboldcpp-nocuda.exe"
+   ],
+   "keep": 1,
+   "update_interval_days": 14,
+   "local_path": "software/koboldcpp",
+   "license": "AGPL-3.0",
+   "notes": "Single-file runner with Vulkan (the nocuda builds); good for writing/roleplay."
+  },
+  {
+   "id": "lemonade",
+   "type": "github_release",
+   "tier": "extended",
+   "repo": "lemonade-sdk/lemonade",
+   "include": [
+    "*.deb",
+    "*.msi",
+    "lemonade-embeddable-*-ubuntu-x64.tar.gz",
+    "lemonade-embeddable-*-windows-x64.zip"
+   ],
+   "keep": 1,
+   "update_interval_days": 14,
+   "local_path": "software/lemonade",
+   "license": "Apache-2.0",
+   "notes": "AMD's local LLM server (llama.cpp Vulkan/ROCm + NPU) for Ryzen AI."
+  },
+  {
+   "id": "lm-studio",
+   "type": "url_list",
+   "tier": "extended",
+   "follow_latest": true,
+   "local_path": "software/lm-studio",
+   "files": [
+    {
+     "url": "https://lmstudio.ai/download/latest/linux/x64"
+    },
+    {
+     "url": "https://lmstudio.ai/download/latest/win32/x64"
+    }
+   ],
+   "license": "Proprietary (free for home and work use; see lmstudio.ai/terms)",
+   "notes": "LM Studio desktop app, Linux AppImage + Windows installer."
+  },
+  {
+   "id": "oci-llama-cpp-server-vulkan",
+   "type": "oci_image",
+   "tier": "extended",
+   "image": "ghcr.io/ggml-org/llama.cpp:server-vulkan",
+   "local_path": "software/containers/llama.cpp-server-vulkan",
+   "notes": "llama-server container (Vulkan). docker load -i / podman load."
+  },
+  {
+   "id": "oci-open-webui",
+   "type": "oci_image",
+   "tier": "extended",
+   "image": "ghcr.io/open-webui/open-webui:main",
+   "local_path": "software/containers/open-webui",
+   "notes": "Open WebUI container."
+  },
+  {
+   "id": "oci-ollama-rocm",
+   "type": "oci_image",
+   "tier": "extended",
+   "image": "docker.io/ollama/ollama:rocm",
+   "local_path": "software/containers/ollama-rocm",
+   "notes": "Ollama ROCm container."
+  },
+  {
+   "id": "docs-abliteration-articles",
+   "type": "url_list",
+   "tier": "core",
+   "local_path": "docs/articles/abliteration",
+   "files": [
+    {
+     "url": "https://huggingface.co/blog/mlabonne/abliteration",
+     "name": "mlabonne-abliteration.html"
+    },
+    {
+     "url": "https://huggingface.co/blog/grimjim/norm-preserving-biprojected-abliteration",
+     "name": "grimjim-norm-preserving-biprojected-abliteration.html"
+    }
+   ],
+   "notes": "Saved web pages explaining abliteration (downloaded once)."
+  },
+  {
+   "id": "wheels-abliterate-rocm-linux",
+   "type": "url_list",
+   "tier": "core",
+   "lock": "locks/abliterate-rocm__linux-x86_64-py312.json",
+   "local_path": "wheels/linux-x86_64-py312/abliterate-rocm",
+   "notes": "Abliteration on Strix Halo: AMD ROCm PyTorch + heretic-llm 2.x, plus the deps of jim-plus/llm-abliteration and Sumandora/remove-refusals-with-transformers"
+  },
+  {
+   "id": "wheels-axolotl-rocm-linux",
+   "type": "url_list",
+   "tier": "extended",
+   "lock": "locks/axolotl-rocm__linux-x86_64-py312.json",
+   "local_path": "wheels/linux-x86_64-py312/axolotl-rocm",
+   "notes": "Axolotl fine-tuning framework with ROCm PyTorch (optional; unsloth is the main path)"
+  },
+  {
+   "id": "wheels-finetune-rocm-linux",
+   "type": "url_list",
+   "tier": "core",
+   "lock": "locks/finetune-rocm__linux-x86_64-py312.json",
+   "local_path": "wheels/linux-x86_64-py312/finetune-rocm",
+   "notes": "Fine-tuning on Strix Halo (gfx1151): AMD ROCm PyTorch + unsloth, transformers, peft, trl, accelerate, datasets, bitsandbytes, JupyterLab"
+  },
+  {
+   "id": "wheels-llamacpp-convert-linux",
+   "type": "url_list",
+   "tier": "core",
+   "lock": "locks/llamacpp-convert__linux-x86_64-py312.json",
+   "local_path": "wheels/linux-x86_64-py312/llamacpp-convert",
+   "notes": "Exact Python deps for llama.cpp convert_hf_to_gguf.py (llama.cpp's own requirements file, CPU PyTorch)"
+  },
+  {
+   "id": "wheels-llamacpp-convert-windows",
+   "type": "url_list",
+   "tier": "core",
+   "lock": "locks/llamacpp-convert__windows-amd64-py312.json",
+   "local_path": "wheels/windows-amd64-py312/llamacpp-convert",
+   "notes": "llamacpp-convert wheels for Windows (Python 3.12)"
+  },
+  {
+   "id": "wheels-llm-compressor-cpu-linux",
+   "type": "url_list",
+   "tier": "extended",
+   "lock": "locks/llm-compressor-cpu__linux-x86_64-py312.json",
+   "local_path": "wheels/linux-x86_64-py312/llm-compressor-cpu",
+   "notes": "vLLM llm-compressor (CUDA-first; CPU PyTorch here) for producing compressed-tensors checkpoints"
+  },
+  {
+   "id": "wheels-open-webui-linux",
+   "type": "url_list",
+   "tier": "core",
+   "lock": "locks/open-webui__linux-x86_64-py312.json",
+   "local_path": "wheels/linux-x86_64-py312/open-webui",
+   "notes": "Open WebUI chat frontend (CPU PyTorch for its built-in embedding/RAG)"
+  },
+  {
+   "id": "wheels-open-webui-windows",
+   "type": "url_list",
+   "tier": "core",
+   "lock": "locks/open-webui__windows-amd64-py312.json",
+   "local_path": "wheels/windows-amd64-py312/open-webui",
+   "notes": "Open WebUI chat frontend for Windows (CPU PyTorch)"
+  },
+  {
+   "id": "wheels-quantize-rocm-linux",
+   "type": "url_list",
+   "tier": "core",
+   "lock": "locks/quantize-rocm__linux-x86_64-py312.json",
+   "local_path": "wheels/linux-x86_64-py312/quantize-rocm",
+   "notes": "Quantization on Strix Halo: AMD ROCm PyTorch + Intel AutoRound (GGUF/GPTQ/AWQ export)"
+  },
+  {
+   "id": "wheels-tts-kokoro-linux",
+   "type": "url_list",
+   "tier": "extended",
+   "lock": "locks/tts-kokoro__linux-x86_64-py312.json",
+   "local_path": "wheels/linux-x86_64-py312/tts-kokoro",
+   "notes": "Kokoro TTS runtime (CPU PyTorch)"
+  }
+ ]
+}
