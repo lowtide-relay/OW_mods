@@ -103,6 +103,19 @@
    "notes": "Speech-to-text for whisper.cpp / Open WebUI."
   },
   {
+   "id": "cohere-transcribe-2.0-q8_0",
+   "type": "hf_model",
+   "tier": "core",
+   "repo": "ggml-org/cohere-transcribe-2.0-GGUF",
+   "include": [
+    "cohere-transcribe-2.0-Q8_0.gguf",
+    "mmproj-cohere-transcribe-2.0-Q8_0.gguf"
+   ],
+   "local_path": "models/CohereLabs/cohere-transcribe-2.0/Q8_0",
+   "license": "Apache-2.0",
+   "notes": "Speech-to-text (2B, 14 languages, released 2026-12-09; most accurate open-weight ASR per Cohere). Runs in llama-server /v1/audio/transcriptions with the mmproj file (llama.cpp PR #34034). No word timestamps; keep Whisper for subtitles/timestamps."
+  },
+  {
    "id": "kokoro-82m",
    "type": "hf_model",
    "tier": "core",
@@ -244,6 +257,22 @@
    "local_path": "models/openai/whisper-large-v3-turbo/original",
    "license": "MIT",
    "notes": "Original (transformers)."
+  },
+  {
+   "id": "cohere-transcribe-2.0-original",
+   "type": "hf_model",
+   "tier": "originals",
+   "repo": "CohereLabs/cohere-transcribe-2.0",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "models/CohereLabs/cohere-transcribe-2.0/original",
+   "license": "Apache-2.0",
+   "notes": "Original (transformers/vLLM), includes alignment/CTC heads."
   },
   {
    "id": "qwen3-coder-next-q4_k_m",

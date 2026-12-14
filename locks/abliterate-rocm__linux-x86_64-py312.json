@@ -24,10 +24,10 @@
   "wheel"
  ],
  "index": "https://stable.repo.amd.com/rocm/whl-next/",
- "generated": "2026-12-10T16:25:25-05:00",
- "total_bytes": 2208793336,
+ "generated": "2026-12-14T08:12:16-05:00",
+ "total_bytes": 2215881227,
  "unresolved": [],
- "requirements_txt": "absl-py==2.5.1\naccelerate==1.16.0\naiohappyeyeballs==2.7.1\naiohttp==3.14.5\naiosignal==1.4.0\nalembic==1.20.1\namd-torch-device-gfx1151==2.15.0+rocm10.2.0\namd-torch-device-gfx115x==2.15.0+rocm10.2.0\namd-torchvision-device-gfx1151==0.29.2+rocm10.2.0\nannotated-doc==0.0.7\nannotated-types==0.8.0\nanyio==4.16.0\nattrs==26.1.0\nbitsandbytes==0.50.2\ncertifi==2026.11.20\nchardet==6.0.0.post1\ncharset-normalizer==3.5.3\nclick==8.5.1\ncloudpickle==3.1.3\ncolorama==0.4.6\ncolorlog==6.12.0\ncontourpy==1.4.0\ncycler==0.12.1\ndataproperty==0.37.0\ndatasets==5.2.0\ndefusedxml==0.7.1\ndill==0.4.1\ndominate==3.1.0\neinops==0.8.2\nevaluate==0.4.6\nfilelock==4.4.2\nfonttools==4.69.1\nfrozenlist==1.8.0\nfsspec==2026.9.0\nh11==0.16.0\nheretic-llm==2.1.0\nhf-xet==1.8.2\nhttpcore==1.0.9\nhttpx==0.29.0\nhuggingface-hub==1.33.0\nidna==3.21\nimmutabledict==4.3.1\njaxtyping==0.3.11\njinja2==3.1.6\njoblib==1.6.0\nkernels==0.18.3\nkiwisolver==1.5.1\nlangdetect==1.0.9\nlm-eval==0.4.13\nlogbook==1.10.1\nlxml==6.2.1\nmako==1.4.3\nmarkdown-it-py==4.3.0\nmarkupsafe==3.0.4\nmatplotlib==3.11.2\nmbstrdecoder==1.1.5\nmdurl==0.1.2\nmore-itertools==11.2.1\nmpmath==1.3.0\nmsgfy==0.2.1\nmultidict==7.2.1\nmultiprocess==0.70.19\nnarwhals==2.31.0\nnetworkx==3.7\nnltk==3.10.4\nnumpy==2.5.5\noptuna==5.1.0\npackaging==26.4\npandas==3.1.2\npathvalidate==3.3.1\npeft==0.22.0\npillow==13.0.0\nportalocker==4.4.2\nprompt-toolkit==3.0.53\npropcache==0.5.4\npsutil==7.2.2\npy-cpuinfo==9.0.0\npyarrow==26.0.1\npydantic-core==2.50.5\npydantic-settings==2.16.4\npydantic==2.14.4\npygments==2.21.0\npyparsing==3.3.3\npytablewriter==0.38.0\npython-dateutil==4.0.0\npython-dotenv==1.2.4\npytz==2026.6\npyyaml==6.0.4\nquestionary==2.1.1\nregex==2026.12.10\nrequests==2.34.2\nrich==15.0.0\nrocm-bootstrap==0.3.0\nrocm-sdk-core==10.2.0\nrocm-sdk-device-gfx1151==10.2.0\nrocm-sdk-libraries==10.2.0\nrocm==10.2.0\nrouge-score==0.1.2\nsacrebleu==2.6.0\nsafetensors==0.8.0\nscikit-learn==1.10.0\nscipy==1.18.1\nsetuptools==84.2.1\nshellingham==1.5.4\nsix==1.17.0\nsqlalchemy==2.1.10\nsqlitedict==2.1.0\nsympy==1.14.0\ntabledata==0.0.26\ntabulate==0.10.0\nthreadpoolctl==3.8.0\ntokenizers==0.23.3\ntomli-w==1.2.0\ntomlkit==0.15.3\ntorch==2.15.0+rocm10.2.0\ntorchaudio==2.11.1+rocm10.2.0\ntorchvision==0.29.2+rocm10.2.0\ntqdm==4.70.1\ntransformers==5.24.1\ntriton==3.9.0+git0a6e13e6.rocm10.2.0\ntypepy==0.3.1\ntyper==0.29.3\ntyping-extensions==4.16.0\ntyping-inspection==0.4.5\ntzdata==2026.6\nurllib3==2.8.0\nwadler-lindig==0.1.8\nwcwidth==0.9.6\nwheel==0.48.0\nword2number==1.1\nxxhash==4.1.0\nyarl==1.25.1\n",
+ "requirements_txt": "absl-py==2.5.1\naccelerate==1.16.0\naiohappyeyeballs==2.7.1\naiohttp==3.14.5\naiosignal==1.4.0\nalembic==1.20.1\namd-torch-device-gfx1151==2.15.0+rocm10.2.0\namd-torch-device-gfx115x==2.15.0+rocm10.2.0\namd-torchvision-device-gfx1151==0.29.2+rocm10.2.0\nannotated-doc==0.0.7\nannotated-types==0.8.0\nanyio==4.16.0\nattrs==26.1.0\nbitsandbytes==0.51.0\ncertifi==2026.11.20\nchardet==6.0.0.post1\ncharset-normalizer==3.5.3\nclick==8.5.1\ncloudpickle==3.1.3\ncolorama==0.4.6\ncolorlog==6.12.0\ncontourpy==1.4.0\ncycler==0.12.1\ndataproperty==0.37.0\ndatasets==5.2.0\ndefusedxml==0.7.1\ndill==0.4.1\ndominate==3.1.0\neinops==0.8.2\nevaluate==0.4.6\nfilelock==4.5.3\nfonttools==4.69.1\nfrozenlist==1.8.0\nfsspec==2026.9.0\nh11==0.16.0\nheretic-llm==2.1.0\nhf-xet==1.8.2\nhttpcore==1.0.9\nhttpx==0.29.0\nhuggingface-hub==1.33.0\nidna==3.22\nimmutabledict==4.3.1\njaxtyping==0.3.11\njinja2==3.1.6\njoblib==1.6.0\nkernels==0.18.3\nkiwisolver==1.5.1\nlangdetect==1.0.9\nlm-eval==0.4.13\nlogbook==1.10.1\nlxml==6.2.1\nmako==1.4.3\nmarkdown-it-py==4.3.0\nmarkupsafe==3.0.4\nmatplotlib==3.11.2\nmbstrdecoder==1.1.5\nmdurl==0.1.2\nmore-itertools==11.2.1\nmpmath==1.3.0\nmsgfy==0.2.1\nmultidict==7.2.1\nmultiprocess==0.70.19\nnarwhals==2.31.0\nnetworkx==3.7\nnltk==3.10.4\nnumpy==2.5.5\noptuna==5.1.0\npackaging==26.4\npandas==3.1.2\npathvalidate==3.3.1\npeft==0.22.0\npillow==13.0.0\nportalocker==4.4.2\nprompt-toolkit==3.0.53\npropcache==0.5.4\npsutil==7.2.2\npy-cpuinfo==9.0.0\npyarrow==26.0.1\npydantic-core==2.50.5\npydantic-settings==2.16.4\npydantic==2.14.4\npygments==2.21.0\npyparsing==3.3.3\npytablewriter==0.38.0\npython-dateutil==4.0.0\npython-dotenv==1.2.4\npytz==2026.6\npyyaml==6.0.4\nquestionary==2.1.1\nregex==2026.12.10\nrequests==2.34.2\nrich==15.0.0\nrocm-bootstrap==0.3.0\nrocm-sdk-core==10.2.0\nrocm-sdk-device-gfx1151==10.2.0\nrocm-sdk-libraries==10.2.0\nrocm==10.2.0\nrouge-score==0.1.2\nsacrebleu==2.6.0\nsafetensors==0.8.0\nscikit-learn==1.10.0\nscipy==1.18.1\nsetuptools==84.2.1\nshellingham==1.5.4\nsix==1.17.0\nsqlalchemy==2.1.10\nsqlitedict==2.1.0\nsympy==1.14.0\ntabledata==0.0.26\ntabulate==0.10.0\nthreadpoolctl==3.8.0\ntokenizers==0.23.3\ntomli-w==1.2.0\ntomlkit==0.15.3\ntorch==2.15.0+rocm10.2.0\ntorchaudio==2.11.1+rocm10.2.0\ntorchvision==0.29.2+rocm10.2.0\ntqdm==4.70.1\ntransformers==5.24.1\ntriton==3.9.0+git0a6e13e6.rocm10.2.0\ntypepy==0.3.1\ntyper==0.29.3\ntyping-extensions==4.16.0\ntyping-inspection==0.4.5\ntzdata==2026.6\nurllib3==2.8.0\nwadler-lindig==0.1.8\nwcwidth==0.9.6\nwheel==0.48.0\nword2number==1.1\nxxhash==4.1.0\nyarl==1.25.1\n",
  "files": [
   {
    "name": "absl_py-2.5.1-py3-none-any.whl",
@@ -121,10 +121,10 @@
    "kind": "wheel"
   },
   {
-   "name": "bitsandbytes-0.50.2-py3-none-manylinux_2_24_x86_64.whl",
-   "url": "https://files.pythonhosted.org/packages/a5/6e/e4e8b75716dbe5e50964f070266e06f4e6806ce051bfb97f52ee162b9310/bitsandbytes-0.50.2-py3-none-manylinux_2_24_x86_64.whl",
-   "sha256": "55348a9a4a21bfd99cf8c7b32fe67b4030ae5c2a05738e03c1747f65fa6ec283",
-   "size": 43139553,
+   "name": "bitsandbytes-0.51.0-py3-none-manylinux_2_24_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/e8/15/89ced4ff66a257326286e1bc0e95066d880fb468c3d376dbbec6300745bf/bitsandbytes-0.51.0-py3-none-manylinux_2_24_x86_64.whl",
+   "sha256": "9ba3e1fdb5744408447501cdd47f65a348fe32701f4e93dc15e4896bff678fe4",
+   "size": 50225216,
    "kind": "wheel"
   },
   {
@@ -240,10 +240,10 @@
    "kind": "wheel"
   },
   {
-   "name": "filelock-4.4.2-py3-none-any.whl",
-   "url": "https://files.pythonhosted.org/packages/9a/79/1d12bfbd90d57f163e456ee402d6624255077ad704484b03725dd0a84fa6/filelock-4.4.2-py3-none-any.whl",
-   "sha256": "6387bd4d45630542a034e393a66e014c9b65a31c5f384b8bdbe383084d9ff55d",
-   "size": 248434,
+   "name": "filelock-4.5.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/f5/f4/a6fdaf33401c9dd6de542823fa4855d0d8ec4379c4da841974cbe5264061/filelock-4.5.3-py3-none-any.whl",
+   "sha256": "06886998a31a109eba424856c325ba935bc3a3d4c78e902b64a0179780f33ea9",
+   "size": 249744,
    "kind": "wheel"
   },
   {
@@ -310,10 +310,10 @@
    "kind": "wheel"
   },
   {
-   "name": "idna-3.21-py3-none-any.whl",
-   "url": "https://files.pythonhosted.org/packages/1a/b2/3b613e8a32f9de30d202ae40031f4946248eb716797a3ecb4fc9d9610ef5/idna-3.21-py3-none-any.whl",
-   "sha256": "387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7",
-   "size": 69750,
+   "name": "idna-3.22-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+   "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+   "size": 70668,
    "kind": "wheel"
   },
   {

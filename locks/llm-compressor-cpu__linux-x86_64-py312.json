@@ -11,10 +11,10 @@
   "wheel"
  ],
  "index": "https://download.pytorch.org/whl/cpu",
- "generated": "2026-12-10T16:25:41-05:00",
- "total_bytes": 331696592,
+ "generated": "2026-12-14T08:12:24-05:00",
+ "total_bytes": 331698820,
  "unresolved": [],
- "requirements_txt": "accelerate==1.16.0\nannotated-doc==0.0.7\nannotated-types==0.8.0\nanyio==4.16.0\nauto-round==0.17.0\ncertifi==2026.11.20\ncharset-normalizer==3.5.3\nclick==8.5.1\ncompressed-tensors==0.20.1\ndatasets==5.2.0\ndill==0.4.1\nfilelock==4.4.2\nfsspec==2026.9.0\nh11==0.16.0\nhf-xet==1.8.2\nhttpcore2==2.18.1\nhttpx2==2.18.1\nhuggingface-hub==2.7.0\nidna==3.21\njinja2==3.1.6\nllmcompressor==0.15.0\nloguru==0.8.0\nmarkdown-it-py==4.3.0\nmarkupsafe==3.0.4\nmdurl==0.1.2\nmpmath==1.3.0\nmultiprocess==0.70.19\nnetworkx==3.7\nnumpy==2.5.5\nnvidia-ml-py==13.620.70\npackaging==26.4\npandas==3.1.2\npillow==13.0.0\npsutil==7.2.2\npy-cpuinfo==9.0.0\npyarrow==26.0.1\npydantic-core==2.50.5\npydantic==2.14.4\npygments==2.21.0\npython-dateutil==4.0.0\npyyaml==6.0.4\nregex==2026.12.10\nrequests==2.34.2\nrich==15.0.0\nsafetensors==0.8.0\nsetuptools==84.2.1\nshellingham==1.5.4\nsympy==1.14.0\ntokenizers==0.23.3\ntorch==2.14.1+cpu\ntqdm==4.70.1\ntransformers==5.21.0\ntruststore==0.10.5\ntyper==0.29.3\ntyping-extensions==4.16.0\ntyping-inspection==0.4.5\ntzdata==2026.6\nurllib3==2.8.0\nwheel==0.48.0\nxxhash==4.1.0\n",
+ "requirements_txt": "accelerate==1.16.0\nannotated-doc==0.0.7\nannotated-types==0.8.0\nanyio==4.16.0\nauto-round==0.17.0\ncertifi==2026.11.20\ncharset-normalizer==3.5.3\nclick==8.5.1\ncompressed-tensors==0.20.1\ndatasets==5.2.0\ndill==0.4.1\nfilelock==4.5.3\nfsspec==2026.9.0\nh11==0.16.0\nhf-xet==1.8.2\nhttpcore2==2.18.1\nhttpx2==2.18.1\nhuggingface-hub==2.7.0\nidna==3.22\njinja2==3.1.6\nllmcompressor==0.15.0\nloguru==0.8.0\nmarkdown-it-py==4.3.0\nmarkupsafe==3.0.4\nmdurl==0.1.2\nmpmath==1.3.0\nmultiprocess==0.70.19\nnetworkx==3.7\nnumpy==2.5.5\nnvidia-ml-py==13.620.70\npackaging==26.4\npandas==3.1.2\npillow==13.0.0\npsutil==7.2.2\npy-cpuinfo==9.0.0\npyarrow==26.0.1\npydantic-core==2.50.5\npydantic==2.14.4\npygments==2.21.0\npython-dateutil==4.0.0\npyyaml==6.0.4\nregex==2026.12.10\nrequests==2.34.2\nrich==15.0.0\nsafetensors==0.8.0\nsetuptools==84.2.1\nshellingham==1.5.4\nsympy==1.14.0\ntokenizers==0.23.3\ntorch==2.14.1+cpu\ntqdm==4.70.1\ntransformers==5.21.0\ntruststore==0.10.5\ntyper==0.29.3\ntyping-extensions==4.16.0\ntyping-inspection==0.4.5\ntzdata==2026.6\nurllib3==2.8.0\nwheel==0.48.0\nxxhash==4.1.0\n",
  "files": [
   {
    "name": "accelerate-1.16.0-py3-none-any.whl",
@@ -94,10 +94,10 @@
    "kind": "wheel"
   },
   {
-   "name": "filelock-4.4.2-py3-none-any.whl",
-   "url": "https://files.pythonhosted.org/packages/9a/79/1d12bfbd90d57f163e456ee402d6624255077ad704484b03725dd0a84fa6/filelock-4.4.2-py3-none-any.whl",
-   "sha256": "6387bd4d45630542a034e393a66e014c9b65a31c5f384b8bdbe383084d9ff55d",
-   "size": 248434,
+   "name": "filelock-4.5.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/f5/f4/a6fdaf33401c9dd6de542823fa4855d0d8ec4379c4da841974cbe5264061/filelock-4.5.3-py3-none-any.whl",
+   "sha256": "06886998a31a109eba424856c325ba935bc3a3d4c78e902b64a0179780f33ea9",
+   "size": 249744,
    "kind": "wheel"
   },
   {
@@ -143,10 +143,10 @@
    "kind": "wheel"
   },
   {
-   "name": "idna-3.21-py3-none-any.whl",
-   "url": "https://files.pythonhosted.org/packages/1a/b2/3b613e8a32f9de30d202ae40031f4946248eb716797a3ecb4fc9d9610ef5/idna-3.21-py3-none-any.whl",
-   "sha256": "387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7",
-   "size": 69750,
+   "name": "idna-3.22-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+   "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+   "size": 70668,
    "kind": "wheel"
   },
   {
