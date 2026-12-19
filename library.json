@@ -888,6 +888,78 @@
    "lock": "locks/tts-kokoro__linux-x86_64-py312.json",
    "local_path": "wheels/linux-x86_64-py312/tts-kokoro",
    "notes": "Kokoro TTS runtime (CPU PyTorch)"
+  },
+  {
+   "id": "loyal-pack-of-pups-ptq1_s-gguf",
+   "type": "hf_model",
+   "tier": "extended",
+   "repo": "DogukanUrker/Pack-of-Pups-PTQ1_S-GGUF",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "models/LoyalAI/Pack-of-Pups/PTQ1_S-GGUF",
+   "license": "Apache-2.0",
+   "notes": "Loyal Pack of Pups (35B MoE, ~3B active, ternary experts, from Qwen4-35B-A3B) as a bit-exact 17.1 GB GGUF repack by a community member, plus the llama.cpp patch (runtime/) and converter (convert/). Needs PrismML's llama.cpp fork at commit 751851bfd6 (source snapshot prism-llama-cpp-src) with runtime/pack-of-pups-ptq1s-prism.patch applied; the patch has CPU (x86 AVX2) and CUDA kernels only, no Vulkan/ROCm/Metal. Stock llama.cpp cannot load it. Build on the NAS CPU: cmake -B build && cmake --build build -j --target llama-server. Run e.g. llama-server -m pack-of-pups-PTQ1_S.gguf --n-cpu-moe 40 --load-mode mmap --lazy-mode on -ot per_layer_token_embd=CPU --jinja (Engram table stays on SSD). Loyal reports 92-99% of Qwen4-35B-A3B on agent/tool tests (tau2 78.8 vs 79.9, BFCL v4 67.2 vs 70.4)."
+  },
+  {
+   "id": "loyal-pack-of-pups-original-pack",
+   "type": "hf_model",
+   "tier": "extended",
+   "repo": "LoyalAI/Pack-of-Pups",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes",
+    "assets/*"
+   ],
+   "flatten": false,
+   "local_path": "models/LoyalAI/Pack-of-Pups/original-pack",
+   "license": "Apache-2.0",
+   "notes": "Loyal's official Pack of Pups release (custom 'pack-of-pups' format: ternary experts in safetensors + 128 lookup/*.tern Engram shards, 16.0 GB). Not loadable by llama.cpp directly; unpack.py expands it to a ~112 GB BF16 folder for vLLM, or the GGUF repack/converter in PTQ1_S-GGUF turns it into the runnable file. Kept as the canonical source."
+  },
+  {
+   "id": "prism-llama-cpp-src",
+   "type": "git_snapshot",
+   "tier": "extended",
+   "repo": "PrismML-Eng/llama.cpp",
+   "branch": "751851bfd6e0cb217eadcb5d086b5affc391db66",
+   "update_interval_days": 3650,
+   "local_path": "software/prism-llama.cpp-src",
+   "license": "MIT",
+   "notes": "PrismML's llama.cpp fork pinned at commit 751851bfd6 (the base the Pack of Pups PTQ1_S patch and Loyal 6GB's patch target). Has the Qwen4 arch, Hadamard-rotated ternary weights, PTQ1_0 and Vulkan PTQ1_0 kernels. Build from source; apply the patch from models/LoyalAI/Pack-of-Pups/PTQ1_S-GGUF/runtime/ first for Pack of Pups."
+  },
+  {
+   "id": "ternary-bonsai-2.5-27b-q2_0",
+   "type": "hf_model",
+   "tier": "extended",
+   "repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "include": [
+    "Ternary-Bonsai-2.5-27B-Q2_0.gguf"
+   ],
+   "local_path": "models/prism-ml/Ternary-Bonsai-2.5-27B/Q2_0",
+   "license": "Apache-2.0",
+   "notes": "Close match, but dense 27B (not MoE): ternary 1.76 bpw, Qwen3.8-27B based, 7.67 GB in the Q2_0 packing that runs on stock llama.cpp b11556+ (incl. Vulkan/ROCm). PrismML: agentic tool calling at FP16 level (avg 77.2 vs 77.7 across tau2, tau3, BFCL v3/v4, AppWorld), ~90% of FP16 on agentic coding. Text only (vision mmproj not included)."
+  },
+  {
+   "id": "loyal-6gb-ternary-gguf",
+   "type": "hf_model",
+   "tier": "extended",
+   "repo": "LoyalAI/loyal-6gb",
+   "include": [
+    "*"
+   ],
+   "exclude": [
+    ".gitattributes"
+   ],
+   "flatten": false,
+   "local_path": "models/LoyalAI/loyal-6gb/TQ1_0",
+   "license": "Apache-2.0",
+   "notes": "Close match, but dense 27B (not MoE): Loyal's ternary Qwen3.8-27B, one 6.16 GB GGUF (TQ1_0 weights). Loyal reports tau2 82.4, BFCL v4 75.0, tau3 84.2 (vs 80.6 / 70.8 / 72.8 for Qwen3.8-27B BF16). Needs a llama.cpp with the 'explicit-post' sign mode: runtime/llama-cpp-explicit-post.patch against commit 1f1e6cb (Loyal's base) - stock llama.cpp and the pinned PrismML fork reject explicit-post."
   }
  ]
 }
