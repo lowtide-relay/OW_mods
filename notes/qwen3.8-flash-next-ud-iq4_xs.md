@@ -1,7 +1,7 @@
 # Qwen3.8-Flash-Next (UD-IQ4_XS GGUF)
 
 - **Library ID:** `qwen3.8-flash-next-ud-iq4_xs`
-- **Tier:** `core`
+- **Tier:** `extended`
 - **Hugging Face:** https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF
 - **Library Path:** `models/Qwen/Qwen3.8-Flash-Next/UD-IQ4_XS`
 

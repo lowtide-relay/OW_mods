@@ -24,10 +24,10 @@
   "wheel"
  ],
  "index": "https://stable.repo.amd.com/rocm/whl-next/",
- "generated": "2026-12-14T08:12:16-05:00",
- "total_bytes": 2215881227,
+ "generated": "2026-12-22T08:25:16-05:00",
+ "total_bytes": 2223626343,
  "unresolved": [],
- "requirements_txt": "absl-py==2.5.1\naccelerate==1.16.0\naiohappyeyeballs==2.7.1\naiohttp==3.14.5\naiosignal==1.4.0\nalembic==1.20.1\namd-torch-device-gfx1151==2.15.0+rocm10.2.0\namd-torch-device-gfx115x==2.15.0+rocm10.2.0\namd-torchvision-device-gfx1151==0.29.2+rocm10.2.0\nannotated-doc==0.0.7\nannotated-types==0.8.0\nanyio==4.16.0\nattrs==26.1.0\nbitsandbytes==0.51.0\ncertifi==2026.11.20\nchardet==6.0.0.post1\ncharset-normalizer==3.5.3\nclick==8.5.1\ncloudpickle==3.1.3\ncolorama==0.4.6\ncolorlog==6.12.0\ncontourpy==1.4.0\ncycler==0.12.1\ndataproperty==0.37.0\ndatasets==5.2.0\ndefusedxml==0.7.1\ndill==0.4.1\ndominate==3.1.0\neinops==0.8.2\nevaluate==0.4.6\nfilelock==4.5.3\nfonttools==4.69.1\nfrozenlist==1.8.0\nfsspec==2026.9.0\nh11==0.16.0\nheretic-llm==2.1.0\nhf-xet==1.8.2\nhttpcore==1.0.9\nhttpx==0.29.0\nhuggingface-hub==1.33.0\nidna==3.22\nimmutabledict==4.3.1\njaxtyping==0.3.11\njinja2==3.1.6\njoblib==1.6.0\nkernels==0.18.3\nkiwisolver==1.5.1\nlangdetect==1.0.9\nlm-eval==0.4.13\nlogbook==1.10.1\nlxml==6.2.1\nmako==1.4.3\nmarkdown-it-py==4.3.0\nmarkupsafe==3.0.4\nmatplotlib==3.11.2\nmbstrdecoder==1.1.5\nmdurl==0.1.2\nmore-itertools==11.2.1\nmpmath==1.3.0\nmsgfy==0.2.1\nmultidict==7.2.1\nmultiprocess==0.70.19\nnarwhals==2.31.0\nnetworkx==3.7\nnltk==3.10.4\nnumpy==2.5.5\noptuna==5.1.0\npackaging==26.4\npandas==3.1.2\npathvalidate==3.3.1\npeft==0.22.0\npillow==13.0.0\nportalocker==4.4.2\nprompt-toolkit==3.0.53\npropcache==0.5.4\npsutil==7.2.2\npy-cpuinfo==9.0.0\npyarrow==26.0.1\npydantic-core==2.50.5\npydantic-settings==2.16.4\npydantic==2.14.4\npygments==2.21.0\npyparsing==3.3.3\npytablewriter==0.38.0\npython-dateutil==4.0.0\npython-dotenv==1.2.4\npytz==2026.6\npyyaml==6.0.4\nquestionary==2.1.1\nregex==2026.12.10\nrequests==2.34.2\nrich==15.0.0\nrocm-bootstrap==0.3.0\nrocm-sdk-core==10.2.0\nrocm-sdk-device-gfx1151==10.2.0\nrocm-sdk-libraries==10.2.0\nrocm==10.2.0\nrouge-score==0.1.2\nsacrebleu==2.6.0\nsafetensors==0.8.0\nscikit-learn==1.10.0\nscipy==1.18.1\nsetuptools==84.2.1\nshellingham==1.5.4\nsix==1.17.0\nsqlalchemy==2.1.10\nsqlitedict==2.1.0\nsympy==1.14.0\ntabledata==0.0.26\ntabulate==0.10.0\nthreadpoolctl==3.8.0\ntokenizers==0.23.3\ntomli-w==1.2.0\ntomlkit==0.15.3\ntorch==2.15.0+rocm10.2.0\ntorchaudio==2.11.1+rocm10.2.0\ntorchvision==0.29.2+rocm10.2.0\ntqdm==4.70.1\ntransformers==5.24.1\ntriton==3.9.0+git0a6e13e6.rocm10.2.0\ntypepy==0.3.1\ntyper==0.29.3\ntyping-extensions==4.16.0\ntyping-inspection==0.4.5\ntzdata==2026.6\nurllib3==2.8.0\nwadler-lindig==0.1.8\nwcwidth==0.9.6\nwheel==0.48.0\nword2number==1.1\nxxhash==4.1.0\nyarl==1.25.1\n",
+ "requirements_txt": "absl-py==2.5.1\naccelerate==1.16.0\naiohappyeyeballs==2.7.1\naiohttp==3.14.5\naiosignal==1.4.0\nalembic==1.20.1\namd-torch-device-gfx1151==2.15.0+rocm10.2.0\namd-torch-device-gfx115x==2.15.0+rocm10.2.0\namd-torchvision-device-gfx1151==0.29.2+rocm10.2.0\nannotated-doc==0.0.7\nannotated-types==0.8.0\nanyio==4.16.0\nattrs==26.1.0\nbitsandbytes==0.51.0\ncertifi==2026.11.20\nchardet==6.0.0.post1\ncharset-normalizer==3.5.3\nclick==8.5.1\ncloudpickle==3.1.3\ncolorama==0.4.6\ncolorlog==6.12.0\ncontourpy==1.4.0\ncycler==0.12.1\ndataproperty==0.37.0\ndatasets==5.2.0\ndefusedxml==0.7.1\ndill==0.4.1\ndominate==3.1.0\neinops==0.8.2\nevaluate==0.4.6\nfilelock==4.7.0\nfonttools==4.69.1\nfrozenlist==1.8.0\nfsspec==2026.9.0\nh11==0.16.0\nheretic-llm==2.1.0\nhf-xet==1.8.2\nhttpcore==1.0.9\nhttpx==0.29.0\nhuggingface-hub==1.33.0\nidna==3.22\nimmutabledict==4.3.1\njaxtyping==0.3.11\njinja2==3.1.6\njoblib==1.6.0\nkernels==0.18.3\nkiwisolver==1.5.1\nlangdetect==1.0.9\nlm-eval==0.4.13\nlogbook==1.10.1\nlxml==6.2.1\nmako==1.4.3\nmarkdown-it-py==4.4.0\nmarkupsafe==3.0.4\nmatplotlib==3.11.2\nmbstrdecoder==1.1.5\nmdurl==0.1.2\nmore-itertools==11.2.1\nmpmath==1.3.0\nmsgfy==0.2.1\nmultidict==7.3.0\nmultiprocess==0.70.19\nnarwhals==2.31.0\nnetworkx==3.7\nnltk==3.10.4\nnumpy==2.5.5\noptuna==5.1.0\npackaging==26.4\npandas==3.1.2\npathvalidate==3.3.1\npeft==0.22.0\npillow==13.0.0\nportalocker==4.5.0\nprompt-toolkit==3.0.53\npropcache==0.5.4\npsutil==7.2.2\npy-cpuinfo==9.0.0\npyarrow==27.0.0\npydantic-core==2.50.5\npydantic-settings==2.16.4\npydantic==2.14.4\npygments==2.21.0\npyparsing==3.3.4\npytablewriter==0.38.0\npython-dateutil==4.0.0\npython-dotenv==1.2.4\npytz==2026.6\npyyaml==6.0.5\nquestionary==2.1.1\nregex==2026.12.19\nrequests==2.34.2\nrich==15.0.0\nrocm-bootstrap==0.3.0\nrocm-sdk-core==10.2.0\nrocm-sdk-device-gfx1151==10.2.0\nrocm-sdk-libraries==10.2.0\nrocm==10.2.0\nrouge-score==0.1.2\nsacrebleu==2.6.0\nsafetensors==0.8.0\nscikit-learn==1.10.0\nscipy==1.18.1\nsetuptools==84.2.1\nshellingham==1.5.4\nsix==1.17.0\nsqlalchemy==2.1.10\nsqlitedict==2.1.0\nsympy==1.14.0\ntabledata==0.0.26\ntabulate==0.10.0\nthreadpoolctl==3.8.0\ntokenizers==0.23.3\ntomli-w==1.2.0\ntomlkit==0.15.3\ntorch==2.15.0+rocm10.2.0\ntorchaudio==2.11.1+rocm10.2.0\ntorchvision==0.29.2+rocm10.2.0\ntqdm==4.70.2\ntransformers==5.24.1\ntriton==3.9.0+git0a6e13e6.rocm10.2.0\ntypepy==0.3.1\ntyper==0.29.5\ntyping-extensions==4.16.0\ntyping-inspection==0.4.5\ntzdata==2026.6\nurllib3==2.8.1\nwadler-lindig==0.1.8\nwcwidth==0.9.6\nwheel==0.48.0\nword2number==1.1\nxxhash==4.1.0\nyarl==1.25.1\n",
  "files": [
   {
    "name": "absl_py-2.5.1-py3-none-any.whl",
@@ -240,10 +240,10 @@
    "kind": "wheel"
   },
   {
-   "name": "filelock-4.5.3-py3-none-any.whl",
-   "url": "https://files.pythonhosted.org/packages/f5/f4/a6fdaf33401c9dd6de542823fa4855d0d8ec4379c4da841974cbe5264061/filelock-4.5.3-py3-none-any.whl",
-   "sha256": "06886998a31a109eba424856c325ba935bc3a3d4c78e902b64a0179780f33ea9",
-   "size": 249744,
+   "name": "filelock-4.7.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/98/67/9a25620cfe8714d1cbc824dfa137726f51c3f96907d03481d59dc4b9a826/filelock-4.7.0-py3-none-any.whl",
+   "sha256": "4683ff145006a0a568ae9ebcacedab5b7c36974ff1852beb8d24eb543b68769b",
+   "size": 250968,
    "kind": "wheel"
   },
   {
@@ -394,10 +394,10 @@
    "kind": "wheel"
   },
   {
-   "name": "markdown_it_py-4.3.0-py3-none-any.whl",
-   "url": "https://files.pythonhosted.org/packages/c9/31/5f0ac2f1a1c67423c995c731a11cd4ad05d081a2be969d74f868bdb9cc70/markdown_it_py-4.3.0-py3-none-any.whl",
-   "sha256": "7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa",
-   "size": 96951,
+   "name": "markdown_it_py-4.4.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/18/9e/fe8e0e95757f448e97099819bdfcd0efeea28b85abb4944c13fa9165fe16/markdown_it_py-4.4.0-py3-none-any.whl",
+   "sha256": "54aabf22be5c222fb6267aa11bed4c616658c7cee1ba0dc9bd87a1e3258395ad",
+   "size": 100181,
    "kind": "wheel"
   },
   {
@@ -450,10 +450,10 @@
    "kind": "wheel"
   },
   {
-   "name": "multidict-7.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-   "url": "https://files.pythonhosted.org/packages/43/50/6bd8600b4843f0a9d939e0cc0f4160f4c727bd6c69e4f7e294a1caa93db8/multidict-7.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-   "sha256": "1fb8c1a3480c130c3a6422d5f16f3cad6552bf08c2089dd288ba7134649183b5",
-   "size": 516796,
+   "name": "multidict-7.3.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/33/56/f6f2a1996080f89ccd4390efc4ef9e51b4ddb3aa9b537684c42fb2f8bbb0/multidict-7.3.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+   "sha256": "74345602d05f983cf0aace8a92f5bb47a33c4f3a7a5db57dbfe46850ec75b5b5",
+   "size": 548990,
    "kind": "wheel"
   },
   {
@@ -534,10 +534,10 @@
    "kind": "wheel"
   },
   {
-   "name": "portalocker-4.4.2-py3-none-any.whl",
-   "url": "https://files.pythonhosted.org/packages/e8/43/bca094221a0f9f592fe1e982d090a92075aa302ecaa92c94cc6268a39b2c/portalocker-4.4.2-py3-none-any.whl",
-   "sha256": "e661b91af34fc1806740f8e0e42990fe55cd85cbae55675ac48a400a9656a51b",
-   "size": 129702,
+   "name": "portalocker-4.5.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0f/fc/5c9d32778942b254dbe29528cce6318f23bea0200a9c1b71173baffc72e1/portalocker-4.5.0-py3-none-any.whl",
+   "sha256": "a7155dbbf4b07379980cc01bd2cd367bbb5fcf9646703cd9193ed364a9730c1a",
+   "size": 166169,
    "kind": "wheel"
   },
   {
@@ -569,10 +569,10 @@
    "kind": "wheel"
   },
   {
-   "name": "pyarrow-26.0.1-cp312-cp312-manylinux_2_28_x86_64.whl",
-   "url": "https://files.pythonhosted.org/packages/d3/79/e2fc9b1317b7a21e7bcd57eb035cac3fe72f47af3efe2ec3b4dea9a08a04/pyarrow-26.0.1-cp312-cp312-manylinux_2_28_x86_64.whl",
-   "sha256": "c718bf97a92a6dea97fd1062c3b9f9e2e83cb9cc926e752289fa4ffff41738f9",
-   "size": 55043763,
+   "name": "pyarrow-27.0.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/13/ef/0d5992dc32e440aedf901644d837ff51676d887f77cb584909e19fd28e42/pyarrow-27.0.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+   "sha256": "b7c4215d1230d7af4f53c88010bd94a30d91c5b6fc75b4e2dbc49dd366e9fd69",
+   "size": 62708021,
    "kind": "wheel"
   },
   {
@@ -604,10 +604,10 @@
    "kind": "wheel"
   },
   {
-   "name": "pyparsing-3.3.3-py3-none-any.whl",
-   "url": "https://files.pythonhosted.org/packages/38/bb/d215ee7c73b61497b28a5503f9f53523f294fcc936762b7caf90e0c1c2b5/pyparsing-3.3.3-py3-none-any.whl",
-   "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
-   "size": 126420,
+   "name": "pyparsing-3.3.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ec/8b/ce4d6756098c77d74e9a6d7c9c3f705d72c66f9e05f4af7a0305c6a2dbb3/pyparsing-3.3.4-py3-none-any.whl",
+   "sha256": "908d480b884e4c8418067f47abf4c4a90ac920b2b4e9436d6ca18080337b2dac",
+   "size": 124815,
    "kind": "wheel"
   },
   {
@@ -639,10 +639,10 @@
    "kind": "wheel"
   },
   {
-   "name": "pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-   "url": "https://files.pythonhosted.org/packages/94/80/1d27f7084b983b7cfd1fb35e65a38276d9eddfdcdabc0922bb26cf9521bc/pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-   "sha256": "93bfb2459195406a518e2f487a9bbf01df240175f31e06f5a252ac6734c7bbf0",
-   "size": 849249,
+   "name": "pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/04/ab/fceba584a2f90d2a598200c932c94f1c2ce6f01290a0b0a4971097e46004/pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+   "sha256": "16aa9de7f6e3f71936a4bd131b00fe968a35c5964ae7a2af6395c69686860426",
+   "size": 848765,
    "kind": "wheel"
   },
   {
@@ -653,10 +653,10 @@
    "kind": "wheel"
   },
   {
-   "name": "regex-2026.12.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-   "url": "https://files.pythonhosted.org/packages/aa/c3/b3577bec897034d69596968beffa047ac058c972709f2a8f4e0941293245/regex-2026.12.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-   "sha256": "dd1e49a1e6739678cf4769f1976e6795171313747e0210308da7a722b570b04b",
-   "size": 824506,
+   "name": "regex-2026.12.19-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/a9/46/ebf3ddced122a9b687e50e95840e124b164b6481de0c65ca197ae4dc8e69/regex-2026.12.19-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+   "sha256": "9b2c14356473e044153e9ace989b9c10f64e0dce26bd6b919f2e799727e51ba7",
+   "size": 829393,
    "kind": "wheel"
   },
   {
@@ -849,10 +849,10 @@
    "kind": "wheel"
   },
   {
-   "name": "tqdm-4.70.1-py3-none-any.whl",
-   "url": "https://files.pythonhosted.org/packages/a7/03/921a3d3c75785aca9ebfbfcabfbc3a1be12e2ab5265deb026d55a5a3f83e/tqdm-4.70.1-py3-none-any.whl",
-   "sha256": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
-   "size": 80199,
+   "name": "tqdm-4.70.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/62/3b/1be88874b4a3ba59026e1eb28bf3a1e9b56641162e86cbfd38baeb3282d9/tqdm-4.70.2-py3-none-any.whl",
+   "sha256": "5420da0446299e28e4ffacbf567e78f76c304202c830ce2d8333284137ec592e",
+   "size": 80326,
    "kind": "wheel"
   },
   {
@@ -877,10 +877,10 @@
    "kind": "wheel"
   },
   {
-   "name": "typer-0.29.3-py3-none-any.whl",
-   "url": "https://files.pythonhosted.org/packages/d9/43/a3e7ce867dc4fa852f4223ada99d29bc9ba5faf32496b63ec587cd10a0d7/typer-0.29.3-py3-none-any.whl",
-   "sha256": "1fd37275046faecc86caa2e0e313978c10db71533fc0fe1a48f4e03a60efc23c",
-   "size": 121082,
+   "name": "typer-0.29.5-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0b/83/931bcfca2b987c78713060d24dcd017f39584588d0a6e0caafff037a4089/typer-0.29.5-py3-none-any.whl",
+   "sha256": "4faa8363dddaf3637e17aa3c172ae6d8e036da07cf8956d405e9acaff78d737b",
+   "size": 124255,
    "kind": "wheel"
   },
   {
@@ -905,10 +905,10 @@
    "kind": "wheel"
   },
   {
-   "name": "urllib3-2.8.0-py3-none-any.whl",
-   "url": "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl",
-   "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
-   "size": 135717,
+   "name": "urllib3-2.8.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl",
+   "sha256": "12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435",
+   "size": 137362,
    "kind": "wheel"
   },
   {

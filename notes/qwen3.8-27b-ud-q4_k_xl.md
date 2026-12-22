@@ -1,7 +1,7 @@
 # Qwen3.8-27B (UD-Q4_K_XL GGUF)
 
 - **Library ID:** `qwen3.8-27b-ud-q4_k_xl`
-- **Tier:** `core`
+- **Tier:** `extended`
 - **Hugging Face:** https://huggingface.co/unsloth/Qwen3.8-27B-GGUF
 - **Library Path:** `models/Qwen/Qwen3.8-27B/UD-Q4_K_XL`
 

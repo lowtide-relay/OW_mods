@@ -28,9 +28,37 @@
       "notes": "Higher-quality build of the same model (use the mmproj from the UD-Q4_K_M folder)."
     },
     {
-      "id": "qwen3.8-flash-next-ud-iq4_xs",
+      "id": "nemochonk-nano-95b-a7b-mxfp4",
       "type": "hf_model",
       "tier": "core",
+      "repo": "ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "include": [
+        "NemoChonk-Nano-95B-A7B-Preview-MXFP4.gguf",
+        "mmproj-NemoChonk-Nano-95B-A7B-Preview-Q8_0.gguf",
+        "mtp-NemoChonk-Nano-95B-A7B-Preview-MXFP4.gguf"
+      ],
+      "local_path": "models/mistralai/NemoChonk-Nano-95B-A7B-Preview/MXFP4",
+      "license": "Mistral 5 Ecosystem Open-Weight License (modified MIT; free under $1B revenue & non-MaaS)",
+      "notes": "Flagship heavy reasoning & safety-analysis MoE (95.2B total, 6.7B active, 1M context, vision). Native MXFP4 + Q8_0 mmproj + MTP sidecar; AA Intelligence 35.6, 82.4% non-hallucination."
+    },
+    {
+      "id": "muse-glimmer-1.5-30b-qad-q4_k",
+      "type": "hf_model",
+      "tier": "core",
+      "repo": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "include": [
+        "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+        "mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+        "dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf"
+      ],
+      "local_path": "models/meta-models/Muse-Glimmer-1.5-30B/QAD-INT4-Q4_K",
+      "license": "Apache-2.0",
+      "notes": "Top dense 30B multimodal coding, agentic & reasoning pick (1M+ context, image+video). Official Meta QAD INT4 Q4_K + mmproj + DFlash-2 speculative drafter (llama.cpp PR #35153+)."
+    },
+    {
+      "id": "qwen3.8-flash-next-ud-iq4_xs",
+      "type": "hf_model",
+      "tier": "extended",
       "repo": "unsloth/Qwen3.8-Flash-Next-GGUF",
       "include": [
         "UD-IQ4_XS/*.gguf",
@@ -43,7 +71,7 @@
     {
       "id": "qwen3.8-27b-ud-q4_k_xl",
       "type": "hf_model",
-      "tier": "core",
+      "tier": "extended",
       "repo": "unsloth/Qwen3.8-27B-GGUF",
       "include": [
         "Qwen3.8-27B-UD-Q4_K_XL.gguf",
@@ -161,6 +189,22 @@
       "local_path": "models/Qwen/Qwen4-35B-A3B/original",
       "license": "Apache-2.0",
       "notes": "BF16 original: source for re-quantizing and abliteration."
+    },
+    {
+      "id": "muse-glimmer-1.5-30b-original",
+      "type": "hf_model",
+      "tier": "originals",
+      "repo": "meta-models/Muse-Glimmer-1.5-30B",
+      "include": [
+        "*"
+      ],
+      "exclude": [
+        ".gitattributes"
+      ],
+      "flatten": false,
+      "local_path": "models/meta-models/Muse-Glimmer-1.5-30B/original",
+      "license": "Apache-2.0",
+      "notes": "Canonical BF16 full-precision source for Muse Glimmer 1.5 30B (fine-tuning, abliteration, custom quants)."
     },
     {
       "id": "qwen3.8-27b-safetensors",
@@ -970,8 +1014,8 @@
         {
           "url": "https://raw.githubusercontent.com/lowtide-relay/OW_mods/main/MODEL_NOTES.md",
           "name": "MODEL_NOTES.md",
-          "sha256": "0e5cf29a1972ea841b92f0558be27a2d65793404fd0f67e7b81963d17f018d37",
-          "size": 8106
+          "sha256": "a6e30d66bcd3c3a8fce6e4a902896cd54c02115e98a65ea05b5623b7db364539",
+          "size": 8947
         }
       ],
       "notes": "Master index of capability, runtime, and hardware notes for all models in the library."
@@ -1009,14 +1053,14 @@
     {
       "id": "note-qwen3.8-flash-next-ud-iq4_xs",
       "type": "url_list",
-      "tier": "core",
+      "tier": "extended",
       "local_path": "models/Qwen/Qwen3.8-Flash-Next/UD-IQ4_XS/notes",
       "files": [
         {
           "url": "https://raw.githubusercontent.com/lowtide-relay/OW_mods/main/notes/qwen3.8-flash-next-ud-iq4_xs.md",
           "name": "NOTES.md",
-          "sha256": "5c28aea2efab1b52513df553b54d2e08191ca65fe8c99f372671f629373d36c9",
-          "size": 2359
+          "sha256": "309a2bdde536c5636f5e27fa3f384baab30d1f0a868dfff5fa2ae733a2977a04",
+          "size": 2363
         }
       ],
       "notes": "Capability, runtime, and hardware notes for qwen3.8-flash-next-ud-iq4_xs."
@@ -1024,14 +1068,14 @@
     {
       "id": "note-qwen3.8-27b-ud-q4_k_xl",
       "type": "url_list",
-      "tier": "core",
+      "tier": "extended",
       "local_path": "models/Qwen/Qwen3.8-27B/UD-Q4_K_XL/notes",
       "files": [
         {
           "url": "https://raw.githubusercontent.com/lowtide-relay/OW_mods/main/notes/qwen3.8-27b-ud-q4_k_xl.md",
           "name": "NOTES.md",
-          "sha256": "79682002b0211297c9d187b5162b32feacadeee6d99f261efed00eceb1e8bb52",
-          "size": 2053
+          "sha256": "e8a297c6a34cac75bc2952357aaa77ccc10c037357f7801e7cf3b9b0fb3b9221",
+          "size": 2057
         }
       ],
       "notes": "Capability, runtime, and hardware notes for qwen3.8-27b-ud-q4_k_xl."
@@ -1455,6 +1499,51 @@
         }
       ],
       "notes": "Capability, runtime, and hardware notes for loyal-6gb-ternary-gguf."
+    },
+    {
+      "id": "note-nemochonk-nano-95b-a7b-mxfp4",
+      "type": "url_list",
+      "tier": "core",
+      "local_path": "models/mistralai/NemoChonk-Nano-95B-A7B-Preview/MXFP4/notes",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/lowtide-relay/OW_mods/main/notes/nemochonk-nano-95b-a7b-mxfp4.md",
+          "name": "NOTES.md",
+          "sha256": "169dd18f96acdad782379588e7dea8db2cb8f0053816fefccbb6e3ae4c0c28a4",
+          "size": 3646
+        }
+      ],
+      "notes": "Capability, runtime, and hardware notes for nemochonk-nano-95b-a7b-mxfp4."
+    },
+    {
+      "id": "note-muse-glimmer-1.5-30b-qad-q4_k",
+      "type": "url_list",
+      "tier": "core",
+      "local_path": "models/meta-models/Muse-Glimmer-1.5-30B/QAD-INT4-Q4_K/notes",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/lowtide-relay/OW_mods/main/notes/muse-glimmer-1.5-30b-qad-q4_k.md",
+          "name": "NOTES.md",
+          "sha256": "a29afac71ea6f0b801ba987580c28c79df48c96b8343cf27a3edf7252a847290",
+          "size": 3531
+        }
+      ],
+      "notes": "Capability, runtime, and hardware notes for muse-glimmer-1.5-30b-qad-q4_k."
+    },
+    {
+      "id": "note-muse-glimmer-1.5-30b-original",
+      "type": "url_list",
+      "tier": "originals",
+      "local_path": "models/meta-models/Muse-Glimmer-1.5-30B/original/notes",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/lowtide-relay/OW_mods/main/notes/muse-glimmer-1.5-30b-original.md",
+          "name": "NOTES.md",
+          "sha256": "878aef2330fc523465e8dde19159887e2c040f336e672de2302d36dfb3d78ef5",
+          "size": 2236
+        }
+      ],
+      "notes": "Capability, runtime, and hardware notes for muse-glimmer-1.5-30b-original."
     }
   ]
 }
