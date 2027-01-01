@@ -1,6 +1,6 @@
 # Model Library Notes
 
-Comprehensive capability, runtime, and hardware notes for all **36 models** in `library.json`.
+Comprehensive capability, runtime, and hardware notes for all **34 models** in `library.json`.
 
 Each model's individual note is also synced automatically into `<model_folder>/notes/NOTES.md` alongside its weights.
 
@@ -35,18 +35,16 @@ Each model's individual note is also synced automatically into `<model_folder>/n
 | `whisper-large-v3-turbo-original` | 809M | 1.62 GB | MIT | Native PyTorch/Transformers Whisper source for Python ASR pipelines, WhisperX, and fine-tuning. | [notes/whisper-large-v3-turbo-original.md](notes/whisper-large-v3-turbo-original.md) |
 | `cohere-transcribe-2.0-original` | 2.15B | 4.32 GB | Apache-2.0 | Full-precision Cohere ASR v2 source including alignment/CTC heads for Transformers/vLLM. | [notes/cohere-transcribe-2.0-original.md](notes/cohere-transcribe-2.0-original.md) |
 
-## Tier: `extended` (15 models, ~591.8 GB)
+## Tier: `extended` (13 models, ~384.0 GB)
 
 | Model ID | Type / Params | Size | License | Summary | Note |
 |---|---|---|---|---|---|
 | `qwen3.8-flash-next-ud-iq4_xs` | ~176.9B total | 94.58 GB | Qwen Community License 1.0 (check terms) | Former core heavy reasoning MoE (demoted when NemoChonk-Nano-95B-A7B joined core). | [notes/qwen3.8-flash-next-ud-iq4_xs.md](notes/qwen3.8-flash-next-ud-iq4_xs.md) |
 | `qwen3.8-27b-ud-q4_k_xl` | 27.3B dense | 18.59 GB | Apache-2.0 | Former core dense 27B baseline (demoted when Muse Glimmer 1.5 30B joined core). | [notes/qwen3.8-27b-ud-q4_k_xl.md](notes/qwen3.8-27b-ud-q4_k_xl.md) |
-| `qwen3-coder-next-q4_k_m` | 79.7B total, ~3B active per token | 48.41 GB | Apache-2.0 | Dedicated 80B-A3B coding and agentic software engineering specialist. | [notes/qwen3-coder-next-q4_k_m.md](notes/qwen3-coder-next-q4_k_m.md) |
 | `gpt-oss-120b-mxfp4` | 116.8B total, ~5.1B active per token | 63.39 GB | Apache-2.0 | Apache-2.0 120B-class reasoning & tool-use alternate with native MXFP4 precision. | [notes/gpt-oss-120b-mxfp4.md](notes/gpt-oss-120b-mxfp4.md) |
 | `gpt-oss-20b-mxfp4` | 20.9B total, ~3.6B active per token | 12.11 GB | Apache-2.0 | Fast 16 GB-friendly reasoning/tool-use MoE model in the Apache-2.0 gpt-oss family. | [notes/gpt-oss-20b-mxfp4.md](notes/gpt-oss-20b-mxfp4.md) |
 | `gemma-4-26b-a4b-qat-q4_0` | 25.2B–25.8B total, ~4B active per token | 15.63 GB | Apache-2.0 | Fast, natural-writing 26B-A4B multimodal MoE trained specifically for 4-bit quality. | [notes/gemma-4-26b-a4b-qat-q4_0.md](notes/gemma-4-26b-a4b-qat-q4_0.md) |
 | `qwen4-35b-a3b-mtp-draft` | Auxiliary prediction head | 2.01 GB | Apache-2.0 | Companion speculative-decoding head to accelerate Qwen4-35B-A3B generation. | [notes/qwen4-35b-a3b-mtp-draft.md](notes/qwen4-35b-a3b-mtp-draft.md) |
-| `qwen3-coder-next-original` | 79.7B total, ~3B active per token | 159.38 GB | Apache-2.0 | Archival BF16 source for custom quantization or multi-GPU serving of Qwen3-Coder-Next. | [notes/qwen3-coder-next-original.md](notes/qwen3-coder-next-original.md) |
 | `gpt-oss-120b-original` | 116.8B total, ~5.1B active per token | 65.28 GB | Apache-2.0 | Official Hugging Face safetensors release of gpt-oss-120b for vLLM, Transformers, and conversion. | [notes/gpt-oss-120b-original.md](notes/gpt-oss-120b-original.md) |
 | `gpt-oss-20b-original` | 20.9B total, ~3.6B active per token | 13.79 GB | Apache-2.0 | Official safetensors source of gpt-oss-20b for vLLM, Unsloth/LoRA fine-tuning, and Bedrock workflows. | [notes/gpt-oss-20b-original.md](notes/gpt-oss-20b-original.md) |
 | `gemma-4-26b-a4b-original` | 25.8B total, ~4B active per token | 51.64 GB | Apache-2.0 | Canonical BF16 source for custom quantization, abliteration, or vLLM serving of Gemma-4-26B-A4B. | [notes/gemma-4-26b-a4b-original.md](notes/gemma-4-26b-a4b-original.md) |

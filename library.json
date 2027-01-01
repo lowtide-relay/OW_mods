@@ -319,18 +319,6 @@
       "notes": "Original (transformers/vLLM), includes alignment/CTC heads."
     },
     {
-      "id": "qwen3-coder-next-q4_k_m",
-      "type": "hf_model",
-      "tier": "extended",
-      "repo": "Qwen/Qwen3-Coder-Next-GGUF",
-      "include": [
-        "Qwen3-Coder-Next-Q4_K_M/*.gguf"
-      ],
-      "local_path": "models/Qwen/Qwen3-Coder-Next/Q4_K_M",
-      "license": "Apache-2.0",
-      "notes": "Coding/agents alternate, 80B-A3B."
-    },
-    {
       "id": "gpt-oss-120b-mxfp4",
       "type": "hf_model",
       "tier": "extended",
@@ -377,22 +365,6 @@
       "local_path": "models/Qwen/Qwen4-35B-A3B/MTP",
       "license": "Apache-2.0",
       "notes": "Multi-token-prediction head for speculative decoding (only if your llama.cpp build supports it)."
-    },
-    {
-      "id": "qwen3-coder-next-original",
-      "type": "hf_model",
-      "tier": "extended",
-      "repo": "Qwen/Qwen3-Coder-Next",
-      "include": [
-        "*"
-      ],
-      "exclude": [
-        ".gitattributes"
-      ],
-      "flatten": false,
-      "local_path": "models/Qwen/Qwen3-Coder-Next/original",
-      "license": "Apache-2.0",
-      "notes": "BF16 original."
     },
     {
       "id": "gpt-oss-120b-original",
@@ -1030,8 +1002,8 @@
         {
           "url": "https://raw.githubusercontent.com/lowtide-relay/OW_mods/main/MODEL_NOTES.md",
           "name": "MODEL_NOTES.md",
-          "sha256": "d57ca1348d54297c72a6bc2939778edc3c315ef86fd9c15efeb2a583bbce65ca",
-          "size": 9269
+          "sha256": "583bb91309ae89f1e16c37a1368180ef1d76e0002e389960ff60eab7bbfc7e02",
+          "size": 8779
         }
       ],
       "notes": "Master index of capability, runtime, and hardware notes for all models in the library."
@@ -1322,21 +1294,6 @@
       "notes": "Capability, runtime, and hardware notes for cohere-transcribe-2.0-original."
     },
     {
-      "id": "note-qwen3-coder-next-q4_k_m",
-      "type": "url_list",
-      "tier": "extended",
-      "local_path": "models/Qwen/Qwen3-Coder-Next/Q4_K_M/notes",
-      "files": [
-        {
-          "url": "https://raw.githubusercontent.com/lowtide-relay/OW_mods/main/notes/qwen3-coder-next-q4_k_m.md",
-          "name": "NOTES.md",
-          "sha256": "dd8adb73769106f6fe448d0818bc568ef1cc11af2a4c121fb28f6477169bd479",
-          "size": 1732
-        }
-      ],
-      "notes": "Capability, runtime, and hardware notes for qwen3-coder-next-q4_k_m."
-    },
-    {
       "id": "note-gpt-oss-120b-mxfp4",
       "type": "url_list",
       "tier": "extended",
@@ -1375,8 +1332,8 @@
         {
           "url": "https://raw.githubusercontent.com/lowtide-relay/OW_mods/main/notes/gemma-4-26b-a4b-qat-q4_0.md",
           "name": "NOTES.md",
-          "sha256": "368eff7056cd3e1b69fc78c3e3fd2767378d80d0f69c3206fa35a78371b1860a",
-          "size": 1646
+          "sha256": "37a5918b0b1d83fa34954716d1631b1062db51922d382bd3424d64a35d260ce6",
+          "size": 1625
         }
       ],
       "notes": "Capability, runtime, and hardware notes for gemma-4-26b-a4b-qat-q4_0."
@@ -1395,21 +1352,6 @@
         }
       ],
       "notes": "Capability, runtime, and hardware notes for qwen4-35b-a3b-mtp-draft."
-    },
-    {
-      "id": "note-qwen3-coder-next-original",
-      "type": "url_list",
-      "tier": "extended",
-      "local_path": "models/Qwen/Qwen3-Coder-Next/original/notes",
-      "files": [
-        {
-          "url": "https://raw.githubusercontent.com/lowtide-relay/OW_mods/main/notes/qwen3-coder-next-original.md",
-          "name": "NOTES.md",
-          "sha256": "8384563397c61c892d1e21e6a6c0987e1710d88918d18110ba85d7b7dee84285",
-          "size": 1329
-        }
-      ],
-      "notes": "Capability, runtime, and hardware notes for qwen3-coder-next-original."
     },
     {
       "id": "note-gpt-oss-120b-original",

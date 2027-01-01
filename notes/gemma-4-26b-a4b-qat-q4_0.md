@@ -23,7 +23,7 @@
 
 ## What It's Not Good At
 
-- Hardcore agentic coding or deep multi-step engineering analysis compared to `Qwen4-35B-A3B`, `Qwen3-Coder-Next`, or `Qwen3.8-Flash-Next`.
+- Hardcore agentic coding or deep multi-step engineering analysis compared to `Qwen4-35B-A3B` or `Qwen3.8-Flash-Next`.
 
 ## Relevant Information
 
