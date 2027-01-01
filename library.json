@@ -1006,6 +1006,22 @@
       "notes": "Close match, but dense 27B (not MoE): Loyal's ternary Qwen3.8-27B, one 6.16 GB GGUF (TQ1_0 weights). Loyal reports tau2 82.4, BFCL v4 75.0, tau3 84.2 (vs 80.6 / 70.8 / 72.8 for Qwen3.8-27B BF16). Needs a llama.cpp with the 'explicit-post' sign mode: runtime/llama-cpp-explicit-post.patch against commit 1f1e6cb (Loyal's base) - stock llama.cpp and the pinned PrismML fork reject explicit-post."
     },
     {
+      "id": "minicpm-o-5.5-original",
+      "type": "hf_model",
+      "tier": "originals",
+      "repo": "openbmb/MiniCPM-o-5_5",
+      "include": [
+        "*"
+      ],
+      "exclude": [
+        ".gitattributes"
+      ],
+      "flatten": false,
+      "local_path": "models/openbmb/MiniCPM-o-5_5/original",
+      "license": "Apache-2.0",
+      "notes": "Canonical BF16 full-precision source for MiniCPM-o 5.5, a full-duplex omni-modal model (fine-tuning voice/vision behavior, custom quants). Includes custom code and speech assets."
+    },
+    {
       "id": "docs-model-notes",
       "type": "url_list",
       "tier": "core",
@@ -1014,8 +1030,8 @@
         {
           "url": "https://raw.githubusercontent.com/lowtide-relay/OW_mods/main/MODEL_NOTES.md",
           "name": "MODEL_NOTES.md",
-          "sha256": "a6e30d66bcd3c3a8fce6e4a902896cd54c02115e98a65ea05b5623b7db364539",
-          "size": 8947
+          "sha256": "d57ca1348d54297c72a6bc2939778edc3c315ef86fd9c15efeb2a583bbce65ca",
+          "size": 9269
         }
       ],
       "notes": "Master index of capability, runtime, and hardware notes for all models in the library."
@@ -1544,6 +1560,21 @@
         }
       ],
       "notes": "Capability, runtime, and hardware notes for muse-glimmer-1.5-30b-original."
+    },
+    {
+      "id": "note-minicpm-o-5.5-original",
+      "type": "url_list",
+      "tier": "originals",
+      "local_path": "models/openbmb/MiniCPM-o-5_5/original/notes",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/lowtide-relay/OW_mods/main/notes/minicpm-o-5.5-original.md",
+          "name": "NOTES.md",
+          "sha256": "78ebfde004e7bc253da058cc251fc595e134d51d11e01fb68bcc5f02949a2ff8",
+          "size": 3904
+        }
+      ],
+      "notes": "Capability, runtime, and hardware notes for minicpm-o-5.5-original."
     }
   ]
 }

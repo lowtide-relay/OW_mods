@@ -1,6 +1,6 @@
 # Model Library Notes
 
-Comprehensive capability, runtime, and hardware notes for all **35 models** in `library.json`.
+Comprehensive capability, runtime, and hardware notes for all **36 models** in `library.json`.
 
 Each model's individual note is also synced automatically into `<model_folder>/notes/NOTES.md` alongside its weights.
 
@@ -20,12 +20,13 @@ Each model's individual note is also synced automatically into `<model_folder>/n
 | `kokoro-82m` | 82M | 0.36 GB | Apache-2.0 | Tiny, natural-sounding open-weight text-to-speech with dozens of included voices. | [notes/kokoro-82m.md](notes/kokoro-82m.md) |
 | `refusal-classifier` | 149M | 0.60 GB | Apache-2.0 | Automated refusal detector used to score model outputs during abliteration/eval. | [notes/refusal-classifier.md](notes/refusal-classifier.md) |
 
-## Tier: `originals` (9 models, ~613.2 GB)
+## Tier: `originals` (10 models, ~686.5 GB)
 
 | Model ID | Type / Params | Size | License | Summary | Note |
 |---|---|---|---|---|---|
 | `qwen4-35b-a3b-original` | ~56.8B total | 113.68 GB | Apache-2.0 | Canonical BF16 source weights for custom quantization, abliteration, and vLLM. | [notes/qwen4-35b-a3b-original.md](notes/qwen4-35b-a3b-original.md) |
 | `muse-glimmer-1.5-30b-original` | 29.6B dense | 59.58 GB | Apache-2.0 | Canonical BF16 source for fine-tuning, abliteration, and custom quantization of Muse Glimmer 1.5 30B. | [notes/muse-glimmer-1.5-30b-original.md](notes/muse-glimmer-1.5-30b-original.md) |
+| `minicpm-o-5.5-original` | 35B total, ~3B active per token | 73.25 GB | Apache-2.0 | Canonical BF16 source of OpenBMB's full-duplex omni-modal model (text, image, video, audio input; text and speech output) for fine-tuning and custom quantization. | [notes/minicpm-o-5.5-original.md](notes/minicpm-o-5.5-original.md) |
 | `qwen3.8-27b-safetensors` | 27.8B dense | 55.59 GB | Apache-2.0 | Dense BF16 source for mature Unsloth LoRA/QLoRA fine-tuning, abliteration, and custom quants. | [notes/qwen3.8-27b-safetensors.md](notes/qwen3.8-27b-safetensors.md) |
 | `qwen3.8-flash-next-original` | 180.0B total | 360.02 GB | Qwen Community License 1.0 (check terms) | Archival 360 GB BF16 source for re-quantizing Qwen3.8-Flash-Next. | [notes/qwen3.8-flash-next-original.md](notes/qwen3.8-flash-next-original.md) |
 | `gemma-4-e4b-original` | 8.0B total | 16.02 GB | Apache-2.0 | Fast BF16 source for rapid fine-tuning experiments, abliteration dry-runs, and custom quants. | [notes/gemma-4-e4b-original.md](notes/gemma-4-e4b-original.md) |
